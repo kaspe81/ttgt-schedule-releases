@@ -2,7 +2,7 @@
 
 Android-приложение для просмотра расписания групп и преподавателей Тихорецкого техникума железнодорожного транспорта. Это независимый неофициальный проект. Для базового расписания интернет не нужен.
 
-**Стабильная версия 1.3.0 «Aurora 2.1», сборка 19.** Android 7.0 (API 24) и новее.
+**Стабильная версия 1.3.0, сборка 19.** Android 7.0 (API 24) и новее.
 
 - [Скачать APK с GitHub Releases](https://github.com/kaspe81/ttgt-schedule-releases/releases/download/v1.3.0/TTGT-Schedule-v1.3.0.apk)
 - [Скачать APK с Google Drive](https://drive.google.com/uc?export=download&id=1FyNuKmT6lZR2jV6JHNrrPVL2Qa4dKcbg)
